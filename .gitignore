@@ -1,0 +1,27 @@
+# secrets
+.env
+*.env.local
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node
+frontend/node_modules/
+frontend/dist/
+
+# local database (regenerate with setup.bat / sql\import_data.py)
+*.db
+*.db-journal
+
+# generated raw data (reproducible from scripts/generate_data.py)
+data/raw/*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

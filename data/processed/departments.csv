@@ -1,0 +1,11 @@
+department_id,department_name,department_type
+1,Emergency,Emergency
+2,Cardiology,Clinical
+3,Orthopedics,Surgical
+4,Pediatrics,Clinical
+5,General Medicine,Clinical
+6,Neurology,Clinical
+7,Oncology,Clinical
+8,General Surgery,Surgical
+9,Obstetrics & Gynecology,Surgical
+10,Intensive Care Unit,Critical Care
